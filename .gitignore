@@ -47,4 +47,4 @@ yarn-error.log*
 # Sentry
 .sentryclirc
 
-config.bat
+.env
